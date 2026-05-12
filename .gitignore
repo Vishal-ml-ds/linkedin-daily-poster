@@ -1,0 +1,10 @@
+.env
+.venv/
+.tmp/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated drafts — regenerated daily by the cron, uploaded as CI artifact.
+runs/
+!runs/.gitkeep
